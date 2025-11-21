@@ -1,0 +1,88 @@
+import 'package:flutter/material.dart';
+// import 'SecondPage.dart'; // Sin 'package:' si está en la misma carpeta
+
+// void main() {
+//   runApp(const MyApp());
+// }
+
+// class MyApp extends StatelessWidget {
+//   const MyApp({super.key});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return MaterialApp(
+//       title: 'Flutter Demo',
+//       theme: ThemeData(
+//         colorScheme: ColorScheme.fromSeed(seedColor: Colors.white),
+//         useMaterial3: true,
+//       ),
+//       home: const MyHomePage(title: 'Flutter Demo Home Page'),
+//     );
+//   }
+// }
+
+// class MyHomePage extends StatefulWidget {
+//   const MyHomePage({super.key, required this.title});
+
+//   final String title;
+
+//   @override
+//   State<MyHomePage> createState() => _MyHomePageState();
+// }
+
+// class _MyHomePageState extends State<MyHomePage> {
+//   @override
+//   Widget build(BuildContext context) {
+//     return Scaffold(
+//       appBar: AppBar(
+//         title: Text(widget.title),
+//       ),
+//       drawer: Drawer(
+//         child: ListView(
+//           padding: EdgeInsets.zero,
+//           children: [
+//             const DrawerHeader(
+//               decoration: BoxDecoration(
+//                 color: Colors.red,
+//               ),
+//               child: Text(
+//                 'Menú Lateral',
+//                 style: TextStyle(
+//                   color: Colors.black,
+//                   fontSize: 25,
+//                 ),
+//               ),
+//             ),
+//             const ListTile(
+//               leading: Icon(Icons.message_sharp),
+//               title: Text('Mensaje'),
+//             ),
+//             ListTile(
+//               leading: const Icon(Icons.account_circle),
+//               title: const Text('Perfil'),
+//               onTap: () {
+//                 Navigator.push(
+//                   context,
+//                   MaterialPageRoute(
+//                     builder: (context) => const SecondRoute(),
+//                   ),
+//                 );
+//               },
+//             ),
+//             const ListTile(
+//               leading: Icon(Icons.settings),
+//               title: Text('Configuraciones'),
+//             ),
+//             ListTile(
+//               leading: const Icon(Icons.change_history),
+//               title: const Text('Historial'),
+//               onTap: () {
+//                 Navigator.pop(context);
+//               },
+//             ),
+//           ],
+//         ),
+//       ),
+//     );
+//   }
+// }
